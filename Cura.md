@@ -12,19 +12,19 @@
 <table border="0" cellspacing="0" cellpadding="0" role="table">
   <tbody><tr>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/Team_Photos/sai2.jpg" width="250"><br>Sai Teja Koribilli (<a href="mailto:sk30386n@pace.edu">sk30386n@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Tej.jpg" width="250"><br>Sai Teja Koribilli (<a href="mailto:sk30386n@pace.edu">sk30386n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/Team_Photos/jigar2.jpg" width="250"><br>Jigar J Shah (<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/JIgarEdited.jpg" width="250"><br>Jigar J Shah (<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/Team_Photos/kuldeep2.jpg" width="250"><br>Kuldeep Raj (<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Kul.jpg" width="250"><br>Kuldeep Raj (<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/Team_Photos/monika2.jpg" width="250"><br>Mounika <br>(<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/monica.jpg" width="250"><br>Mounika <br>(<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/Team_Photos/nikhil2.jpg" width="250"><br>Nikhil (<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Nikki.jpg" width="250"><br>Nikhil (<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
 <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/Team_Photos/bindu2.jpg" width="250"><br>Bindhu Valishetty(<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Bindu.jpg" width="250"><br>Bindhu Valishetty(<a href="mailto:abc@pace.edu">abc@pace.edu</a>)</td>
   </tr>
 </tbody></table>
 ***
