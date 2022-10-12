@@ -16,7 +16,7 @@
     <td align="center" valign="center">
 <img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/JIgarEdited.jpg" width="250"><br>Jigar J Shah (<a href="mailto:js19134n@pace.edu">js19134n@pace.edu</a>)</td>
     <td align="center" valign="center">
-<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Kul.jpg" width="250"><br>Kuldeep Raj Kuluvala (<a href="mailto:kk63804n@pace.edu">kk63804n@pace.edu</a>)</td>
+<img src="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Kul.jpg" width="250"><br>Kuldeep Raj Kaluvala (<a href="mailto:kk63804n@pace.edu">kk63804n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center">
