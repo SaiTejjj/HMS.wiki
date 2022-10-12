@@ -51,7 +51,7 @@
 <p>**Presentations (Sprint Reviews)**</p>
 <ol>
 <li>
-<a href="https://www.youtube.com" rel="nofollow">Watch Deliverable 1 Presentation Video</a> | <a id="user-content-raw-url" href="https://github.com">Click here to download mp4 File</a>
+<a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a> | <a id="user-content-raw-url" href="https://github.com">Click here to download mp4 File</a>
 <br>1a. <a href="https://github.com">View Deliverable 1 Presentation Slides as PDF</a>
 <br>1b. <a id="user-content-raw-url" href="https://github.com">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
