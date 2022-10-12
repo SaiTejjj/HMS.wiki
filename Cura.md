@@ -48,3 +48,11 @@
 
 ***
 <h2>CS691 - Fall 2022 Deliverables</h2>
+<p>**Presentations (Sprint Reviews)**</p>
+<ol>
+<li>
+<a href="https://www.youtube.com/watch?v=BiJcau0LiG0&amp;t" rel="nofollow">Watch Deliverable 1 Presentation Video</a> | <a id="user-content-raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.mp4">Click here to download mp4 File</a>
+<br>1a. <a href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf">View Deliverable 1 Presentation Slides as PDF</a>
+<br>1b. <a id="user-content-raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+</li>
+</ol>
