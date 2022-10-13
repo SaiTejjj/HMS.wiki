@@ -48,7 +48,7 @@
 
 ***
 <h2>CS691 - Fall 2022 Deliverables</h2>
-<p>**Presentations (Sprint Reviews)**</p>
+<p>Sprint 1 Presentation</p>
 <ol>
 <li>
 <a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
