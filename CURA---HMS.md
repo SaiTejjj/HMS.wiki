@@ -52,8 +52,8 @@
 <ol>
 <li>
 <a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
-<br>1a. <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pdf">View Deliverable 1 Presentation Slides as PDF</a>
-<br>1b. <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br>*  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pdf">View Deliverable 1 Presentation Slides as PDF</a>
+<br>*  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
 
