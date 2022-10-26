@@ -67,5 +67,9 @@
 </ol>
 
 ***
+
+<p>Jira</p>
+<a href="https://curaa.atlassian.net/jira/software/projects/CURA/boards/1">Jira</a>
+***
 <h3 align="left">Team Agreement:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf" rel="nofollow">Team Project Agreement</a>
