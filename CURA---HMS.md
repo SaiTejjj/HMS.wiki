@@ -66,6 +66,15 @@
 </li>
 </ol>
 
+<p>Sprint 3 Presentation</p>
+<ol>
+<li>
+<a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
+<br>*  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">View Deliverable 2 Presentation Slides as PDF</a>
+<br>*  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+</li>
+</ol>
+
 ***
 
 <p>Jira</p>
