@@ -70,8 +70,8 @@
 <ol>
 <li>
 <a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
-<br>*  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">View Deliverable 2 Presentation Slides as PDF</a>
-<br>*  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br>*  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">View Deliverable 2 Presentation Slides as PDF</a>
+<br>*  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
 
@@ -79,6 +79,11 @@
 
 <p>Jira</p>
 <a href="https://curaa.atlassian.net/jira/software/projects/CURA/boards/1">Jira</a>
+
+***
+
+<p>Technical Paper</p>
+<a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Tech%20Paper.docx">View Technical Paper</a>
 ***
 <h3 align="left">Team Agreement:</h3>
 <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/TEAM%20PROJECT%20AGREEMENT.pdf" rel="nofollow">Team Project Agreement</a>
