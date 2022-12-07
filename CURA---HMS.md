@@ -70,7 +70,7 @@
 <ol>
 <li>
 <a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
-<br>*  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">View Deliverable 2 Presentation Slides as PDF</a>
+<br>*  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">View Deliverable 3 Presentation Slides as PDF</a>
 <br>*  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 </li>
 </ol>
