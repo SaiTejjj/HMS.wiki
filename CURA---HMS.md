@@ -76,13 +76,11 @@
 </ol>
 
 <p>Sprint 4 Presentation</p>
-<ol>
 <li>
-<br>4<a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 4 Presentation Video</a>
+<a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 4 Presentation Video</a>
 <br>4.1  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pdf">View Deliverable 4 Presentation Slides as PDF</a>
 <br>4.2  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%204.1.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 </li>
-</ol>
 
 ***
 
