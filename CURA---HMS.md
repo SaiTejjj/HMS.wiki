@@ -75,7 +75,7 @@
 </li>
 </ol>
 
-<p>Sprint 4 Presentation</p>
+<p>4. Sprint 4 Presentation</p>
 <ol>
 <li>
 <a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 4 Presentation Video</a>
