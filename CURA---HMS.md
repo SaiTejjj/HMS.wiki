@@ -49,31 +49,25 @@
 ***
 <h2>CS691 - Fall 2022 Deliverables</h2>
 <p>Sprint 1 Presentation</p>
-<ol>
 <li>
-<br>1<a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
+<a href="https://youtu.be/f2jrdA6GgGU" rel="nofollow">Watch Deliverable 1 Presentation Video</a>
 <br>1.1<a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pdf">View Deliverable 1 Presentation Slides as PDF</a>
 <br>1.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20HMS.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 </li>
-</ol>
 
 <p>Sprint 2 Presentation</p>
-<ol>
 <li>
-<br>2<a href="https://youtu.be/h9vrWu9_1yk" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
+<a href="https://youtu.be/h9vrWu9_1yk" rel="nofollow">Watch Deliverable 2 Presentation Video</a>
 <br>2.1<a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pdf">View Deliverable 2 Presentation Slides as PDF</a>
 <br>2.2<a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/CURA%20Sprint%202.0.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 </li>
-</ol>
 
 <p>Sprint 3 Presentation</p>
-<ol>
 <li>
-<br>3 <a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
+<a href="https://youtu.be/htQI4JABW7E" rel="nofollow">Watch Deliverable 3 Presentation Video</a>
 <br>3.1  <a href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pdf">View Deliverable 3 Presentation Slides as PDF</a>
 <br>3.2  <a id="user-content-raw-url" href="https://github.com/SaiTejjj/HMS/blob/main/TeamPictures/Sprint%203.11.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 </li>
-</ol>
 
 <p>Sprint 4 Presentation</p>
 <li>
